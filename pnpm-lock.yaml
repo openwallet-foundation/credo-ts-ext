@@ -3416,8 +3416,8 @@ packages:
     resolution: {integrity: sha512-ujeqbceABgwMZxEJnk2HDY2DlnUZ+9oEcb1KzTVfYHio0UE6dG71n60d8D2I4qNvleWrrXpmjpt7vZeF1LnMZQ==}
     engines: {node: '>=6'}
 
-  tar@7.5.22:
-    resolution: {integrity: sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==}
+  tar@7.5.24:
+    resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
   terser@5.51.2:
@@ -4740,7 +4740,7 @@ snapshots:
 
   '@hyperledger/anoncreds-shared@0.5.0':
     dependencies:
-      tar: 7.5.22
+      tar: 7.5.24
 
   '@hyperledger/indy-vdr-nodejs@0.3.0':
     dependencies:
@@ -4749,7 +4749,7 @@ snapshots:
 
   '@hyperledger/indy-vdr-shared@0.3.0':
     dependencies:
-      tar: 7.5.22
+      tar: 7.5.24
 
   '@isaacs/fs-minipass@4.0.1':
     dependencies:
@@ -4924,7 +4924,7 @@ snapshots:
   '@openwallet-foundation/askar-shared@0.7.0':
     dependencies:
       buffer: 6.0.3
-      tar: 7.5.22
+      tar: 7.5.24
 
   '@owf/cose@0.7.0':
     dependencies:
@@ -7279,7 +7279,7 @@ snapshots:
       inherits: 2.0.4
       readable-stream: 3.6.2
 
-  tar@7.5.22:
+  tar@7.5.24:
     dependencies:
       '@isaacs/fs-minipass': 4.0.1
       chownr: 3.0.0
