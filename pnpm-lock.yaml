@@ -2130,8 +2130,8 @@ packages:
   cosmjs-types@0.10.1:
     resolution: {integrity: sha512-CENXb4O5GN+VyB68HYXFT2SOhv126Z59631rZC56m8uMWa6/cSlFeai8BwZGT1NMepw0Ecf+U8XSOnBzZUWh9Q==}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   crypto-js@4.2.0:
@@ -3416,8 +3416,8 @@ packages:
     resolution: {integrity: sha512-ujeqbceABgwMZxEJnk2HDY2DlnUZ+9oEcb1KzTVfYHio0UE6dG71n60d8D2I4qNvleWrrXpmjpt7vZeF1LnMZQ==}
     engines: {node: '>=6'}
 
-  tar@7.5.22:
-    resolution: {integrity: sha512-MFO/QzvtAOmJbkhOaCTvbGcFN9L9b+JunIsDwaKljSOdcLMea3NJ1k9Usz/rjdfSXTq4dfzfeS7W4p4YOAAHeA==}
+  tar@7.5.24:
+    resolution: {integrity: sha512-to/OxuCk5DeVONcjjODT7aeoRq5NIPPlfPc0tNML+wLlnf6u5BcJz97Uukv3pT3jzorkFhUevylkAiBr+ZmV2w==}
     engines: {node: '>=18'}
 
   terser@5.51.2:
@@ -4740,7 +4740,7 @@ snapshots:
 
   '@hyperledger/anoncreds-shared@0.5.0':
     dependencies:
-      tar: 7.5.22
+      tar: 7.5.24
 
   '@hyperledger/indy-vdr-nodejs@0.3.0':
     dependencies:
@@ -4749,7 +4749,7 @@ snapshots:
 
   '@hyperledger/indy-vdr-shared@0.3.0':
     dependencies:
-      tar: 7.5.22
+      tar: 7.5.24
 
   '@isaacs/fs-minipass@4.0.1':
     dependencies:
@@ -4924,7 +4924,7 @@ snapshots:
   '@openwallet-foundation/askar-shared@0.7.0':
     dependencies:
       buffer: 6.0.3
-      tar: 7.5.22
+      tar: 7.5.24
 
   '@owf/cose@0.7.0':
     dependencies:
@@ -5161,7 +5161,7 @@ snapshots:
 
   '@react-native/debugger-shell@0.88.1(supports-color@8.1.1)':
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       debug: 4.4.3(supports-color@8.1.1)
       fb-dotslash: 0.5.8
     transitivePeerDependencies:
@@ -5842,7 +5842,7 @@ snapshots:
 
   cosmjs-types@0.10.1: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -7279,7 +7279,7 @@ snapshots:
       inherits: 2.0.4
       readable-stream: 3.6.2
 
-  tar@7.5.22:
+  tar@7.5.24:
     dependencies:
       '@isaacs/fs-minipass': 4.0.1
       chownr: 3.0.0
